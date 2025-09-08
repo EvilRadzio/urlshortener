@@ -1,5 +1,5 @@
 # README
-Shitshow thats what it is
+Simple url shortener
 
 Node:20
 Yarn:4.9.3
